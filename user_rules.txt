@@ -17,4 +17,5 @@ lenta.ru##.topic_page__info
 rutracker.org###bn-page-bottom-block
 ! test section
 example.com^$all
+example.org^$all
 
