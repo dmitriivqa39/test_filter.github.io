@@ -16,4 +16,5 @@ lenta.ru##.topic_page__info
 ! Misc section
 rutracker.org###bn-page-bottom-block
 ! test section
+example.com^$all
 
