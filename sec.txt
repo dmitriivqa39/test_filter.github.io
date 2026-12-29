@@ -1,0 +1,2 @@
+||example.com^$removeparam=foo
+||example.org^$document
