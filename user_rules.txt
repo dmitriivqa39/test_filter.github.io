@@ -1,5 +1,6 @@
 ! Title: dmitriivqa39 filters list
 ! Last modified: %timestamp%
+! Version: 1.0.0.0
 ! Description: Blocks annoying ads in different sites.
 
 ! Block dzen and videoplayer
